@@ -32,3 +32,5 @@ A lot of time was spent trying to regularize the NAM feature functions. L2 regul
 Also, the use of the ExU activation function (from the original paper) was found to be not very useful, and in some cases harmful.
 
 The original goal of this project was to somehow control the smoothness of the learned functions, and see how that affected performance. The initial idea was to use spectral normalization to control the Lipschitz constant of each feature network, as is shown by the last experiment notebooks.
+
+The pickled experiments were generated before the project was packaged, so they most likely will not load, as their module/class name have changed. I am not sure if they are recoverable, but, in case they aren't, the code to generate them is still in the notebooks (this shouldn't take more than a day).
